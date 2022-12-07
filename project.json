@@ -1,7 +1,7 @@
 {
-  "name": "一键批量抠图（临时发布）",
+  "name": "一键批量抠图（体验）",
   "description": "利用 Python 脚本调用 removebg api 实现一键批量抠图",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/5895f0c1/nbMHz6u5tBpNLI4I7N41J.webp.png"
+  "cover": "https://static.cleword.cn/uploads/4f9c12e4/Fqsl6-9lAHU6g3azS21js.webp.png"
 }

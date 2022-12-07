@@ -117,26 +117,9 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - |
-         本案例代码的编程环境选用的是Python环境和VScode编辑器，如想要更深入了解Python和Vscode。
-         * Python可点击链接阅读👉 [Python文档](https://www.python.org/doc/)
-         * VScode可点击链接阅读👉 [VScode文档](https://code.visualstudio.com/docs)
-
-  - 发言:
-       谁: 吴枫
-       说:
-        - |
-         你可以根据自己电脑系统选择下载相应的安装包。
-         #### Python环境安装
-          * Windows系统点击下载👉[Windows-Python安装包](https://res.pandateacher.com/TNNI82J11668507966070.10)
-          * Mac系统点击下载👉[Mac-Python安装包](https://res.pandateacher.com/ENW92N841668507966072.10)
-         #### Vscode编辑器
-          * Windows系统点击下载👉 [Windows-VScode安装包](https://res.pandateacher.com/1ICV4O8S1668162086767.zip)
-          * Mac系统点击下载👉[Mac-VScode安装包](https://res.pandateacher.com/ID2Y4JZW1668162142012.zip)
-  - 发言:
-       谁: 吴枫
-       说:
-        - 如果安装过程中遇到困难，我们还为你准备了详细的安装教程，可以注册并登录吴枫订阅平台并进行学习链接👉[吴枫订阅平台](https://hello-wufeng.feishu.cn/wiki/wikcnzQHyLKy6e8gd89F5lULbNf)。
+        - 本案例代码的编程环境选用的是Python环境和VScode编辑器。
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装课，可以注册课灵并登录吴枫订阅平台并进行学习，点击链接👉[吴枫订阅平台](https://wufeng.cleword.com/invite-join/invt71ojww0Sa4qVas0BhSswj)。
+  
 
   - 大纲:
       标题: 2. 下载代码文件并解压
