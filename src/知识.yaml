@@ -182,14 +182,15 @@ $schema: Dialog
         - 注册完成之后，根据官网获取API密钥[API密钥](remove.bg /zh/api#api-changelog)。
         - 接下来，就可以使用你的API密钥进行抠图了。
   - 大纲:
-      标题: 5. 复制API密钥粘贴在remove-bg.py文件
+      标题: 5. 复制API密钥粘贴在【remove-bg.py】文件
 
       等级: 2
   - 发言:
        谁: 吴枫
        说:
         - 获取API密钥之后，对密钥进行复制，并且回到VScode终端。
-        - 点击remove-bg.py文件，按照下面👇所提供的图进行填写，最后用**快捷键【ctrl+s】**进行保存。
+        - 点击remove-bg.py文件，按照下面👇所提供的图进行填写。
+        - 重点注意一下，最后要用**快捷键【ctrl+s】**进行保存，否则**一定会报错**。
   - 图片:
         地址: https://res.pandateacher.com/N72WSPRD1669346575934.png 
   - 发言:
@@ -203,7 +204,7 @@ $schema: Dialog
   - 图片:
         地址: https://res.pandateacher.com/TZU145WB1670425511422.png
   - 大纲:
-      标题: 6. 待抠图的图片放在代码包里面的img文件夹
+      标题: 6. 将待抠图的图片放在代码包里面的img文件夹
       等级: 2 
   - 发言:
        谁: 吴枫
