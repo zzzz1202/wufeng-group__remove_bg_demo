@@ -196,8 +196,12 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-        - 将抠图网页链接粘贴到谷歌浏览器
-        - 网页链接：https://www.remove.bg/zh/api#remove-background
+        - 我为你准备了链接，点击👉[抠图网站](https://www.remove.bg/zh/api#remove-background)即可查看。
+        - 当然，你也可以在下方复制它，然后粘贴到云桌面的谷歌浏览器。
+        - |
+              ```python
+              https://www.remove.bg/zh/api#remove-background
+              ```
   - 图片:
       地址: https://res.pandateacher.com/435WICV11669363388708.jpg
   - 大纲:
