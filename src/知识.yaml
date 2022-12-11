@@ -50,8 +50,8 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 点击下载👉[AI抠图代码包](https://res.pandateacher.com/Z6HH7T4S1669174990644.zip)。
-        - 完成代码包的解压后，使用VSCode打开文件，并新建终端，准备运行代码，如下👇
+        - 点击下载👉[AI抠图代码包](https://res.pandateacher.com/Z6HH7T4S1669174990644.zip)，并进行解压。
+        - 使用VSCode打开文件，并新建终端，准备运行代码，如下👇
   - 图片:
         地址: https://res.pandateacher.com/16HKBOHV1669181109038.png
 
@@ -73,17 +73,23 @@ $schema: Dialog
         - 运行过程中，终端显示如下👇
   - 图片:
         地址: https://res.pandateacher.com/1XU8VCBM1669177022873.png
+
   - 发言:
-       谁: 吴枫
-       说:
-        - 终端显示的内容是在告诉你，程序正在下载removebg的模块。
+      谁: 吴枫
+      说:
+       - 这个项目依赖的模块，可以点击下方链接进行查看👇，这里有个提示
+      名词解释:
+       - 名词: 提示
+         解释: |
+          这些库了解即可，因为是国外的网站，访问会受到一定的限制，需要梯子🪜才可以查看。
+
   - 发言:
        谁: 吴枫
        说:
         - |
-          如果你想要了解这个模块的使用可以点击下方👇链接进行阅读。
           *  [removebg](https://pypi.org/project/remove-bg-api/)
 
+  - 旁白: 调用API，是实现这个案例效果的钥匙🔑。
   - 大纲:
       标题: 4. 注册removbg官网账号，获取抠图的API密钥
       等级: 2
@@ -91,15 +97,12 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 这个代码项目除了下载所需要的模块，还需要获取一个抠图网址的API。
-        - 通过这个API，我们就可以调用这个网址提供的抠图服务。
+        - 通过获取抠图网址的API，我们就可以调用这个网址提供的抠图服务。
         - 关于API的介绍，我们后面会有讲，在这里先不讨论。
         - 点击官网链接进行注册👉[removebg官网](https://www.remove.bg/zh/api#remove-background)。
-        - 注册完成之后，根据官网获取API密钥[API密钥](remove.bg /zh/api#api-changelog)。
-        - 接下来，就可以使用你的API密钥进行抠图了。
+        - 注册完成之后，根据官网获取API密钥[API密钥](https://www.remove.bg/zh/api#api-changelog)。
   - 大纲:
       标题: 5. 复制API密钥粘贴在【remove-bg.py】文件
-
       等级: 2
   - 发言:
        谁: 吴枫
