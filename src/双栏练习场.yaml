@@ -6,11 +6,11 @@ $schema: Dialog
   大纲列表:
     - 标题: 1.准备运行环境
       等级: 1
-    - 标题: a.打开VS Code，点击扩展按钮
+    - 标题: a.打开VSCode，点击扩展按钮
       等级: 2
     - 标题: b.在搜索框输入Chinese，点击install，并在右边再次点击install
       等级: 2
-    - 标题: c.重启VS Code
+    - 标题: c.重启VSCode
       等级: 2
 
     - 标题: 2.打开代码包
@@ -82,7 +82,7 @@ $schema: Dialog
         - 但是因为云桌面的特殊性(一人一机)，被更新后的云桌面，所有软件都会呈现初始状态。
         - 为了能顺畅地开始你的实操，你需要进行一些必要的设置。
   - 大纲:
-      标题: a.打开VS Code，点击扩展按钮
+      标题: a.打开VSCode，点击扩展按钮
       等级: 2
   - 图片:
       地址: https://res.pandateacher.com/FXBQP8RM1669343806059.png
@@ -92,7 +92,7 @@ $schema: Dialog
   - 图片:
       地址: https://res.pandateacher.com/19P4U9FO1669343900860.png
   - 大纲:
-      标题: c.重启VS Code
+      标题: c.重启VSCode
       等级: 2
   - 图片:
       地址: https://res.pandateacher.com/JGDKC7GR1669343952985.png
