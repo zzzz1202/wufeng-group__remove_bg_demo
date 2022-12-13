@@ -21,7 +21,7 @@ $schema: Dialog
       等级: 2
     - 标题: 5. 复制API密钥粘贴在remove-bg.py文件
       等级: 2
-    - 标题: 6. 待抠图的图片放在代码包里面的img文件夹
+    - 标题: 6. 将待抠的图片放在同一个文件夹
       等级: 2
     - 标题: 7. 在VSCode终端输入项目执行指令
       等级: 2
@@ -29,57 +29,62 @@ $schema: Dialog
 
 
   - 大纲:
-      标题: 基本教程
+      标题: 二、基本教程
       等级: 1
-  - 旁白: 安装运行代码环境是跑一个代码项目的重要步骤。
+  - 发言:
+       谁: 吴枫
+       说:
+        - 这款工具叫：Remove.bg 
+        - 基于 Python、Ruby 和深度学习技术开发，通过强大的 AI 人工智能算法自动识别出前景主体与背景图，实现快速抠图。
+        - 怎么使用这款抠图工具呢？方法很简单。
 
   - 大纲:
       标题: 1. 安装编程环境
       等级: 2
-
+  - 旁白: 搭建环境是跑代码项目的重要步骤。
   - 发言:
        谁: 吴枫
        说:
         - 这个案例代码的编程环境选用的是Python解释器和VSCode编辑器。
         - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉[吴枫安装指引](https://wufeng.cleword.com/invite-join/invtEers3gfaf5TK6nhpTwmXQ)。
 
-  - 旁白: 案例代码包是学习案例代码的的一个重要素材。
+
   - 大纲:
       标题: 2. 下载代码文件并解压
       等级: 2
+  - 旁白: 案例代码包是学习案例代码的的一个重要素材。
   - 发言:
        谁: 吴枫
        说:
         - 点击下载👉[AI抠图代码包](https://res.pandateacher.com/Z6HH7T4S1669174990644.zip)，并进行解压。
         - 使用VSCode打开文件，并新建终端，准备运行代码，如下👇
   - 图片:
-        地址: https://res.pandateacher.com/16HKBOHV1669181109038.png
+        地址: https://res.pandateacher.com/BPK23KT91670912878646.png
 
-  - 旁白: 案例所依赖的模块和库，是让这个代码成功跑起来的核心关键点。
   - 大纲:
       标题: 3. VSCode终端输入安装模块的指令
       等级: 2
+  - 旁白: 案例所依赖的模块和库，是让这个代码成功跑起来的核心关键点。
+
   - 发言:
        谁: 吴枫
        说: 
+        - 准备好Python环境后，一行代码安装抠图库：
         - |
-         复制以下代码，粘贴在终端，点击回车运行
+         复制以下代码，粘贴在终端，点击回车运行即可
          ```python
           pip install removebg
           ```
-  - 发言:
-       谁: 吴枫
-       说: 
-        - 运行过程中，终端显示如下👇
+
   - 图片:
-        地址: https://res.pandateacher.com/1XU8VCBM1669177022873.png
+        地址: https://res.pandateacher.com/AAESOSHO1670913628932.jpg
 
   - 发言:
       谁: 吴枫
       说:
-       - 这个项目依赖的模块，可以点击下方链接进行查看👇，这里有个提示
+       - 这个项目依赖的模块，可以点击下方链接进行查看👇
       名词解释:
-       - 名词: 提示
+       - 名词: 查看
          解释: |
           这些库了解即可，因为是国外的网站，访问会受到一定的限制，需要梯子🪜才可以查看。
 
@@ -89,53 +94,57 @@ $schema: Dialog
         - |
           *  [removebg](https://pypi.org/project/remove-bg-api/)
 
-  - 旁白: 调用API，是实现这个案例效果的钥匙🔑。
+
   - 大纲:
       标题: 4. 注册removbg官网账号，获取抠图的API密钥
       等级: 2
-
+  - 旁白: 调用API，是实现这个案例效果的钥匙🔑。
   - 发言:
        谁: 吴枫
        说:
-        - 通过获取抠图网址的API，我们就可以调用这个网址提供的抠图服务。
+        - 通过获取抠图网址的API，我们就可以调用这个工具提供的抠图服务。
         - 关于API的介绍，我们后面会有讲，在这里先不讨论。
-        - 点击官网链接进行注册👉[removebg官网](https://www.remove.bg/zh/api#remove-background)。
-        - 注册完成之后，根据官网获取API密钥[API密钥](https://www.remove.bg/zh/api#api-changelog)。
+        - 首先，点击官网链接注册账号👉[removebg官网](https://www.remove.bg/zh/api#remove-background)。
+        - 其次，在官网获取👉[API密钥](https://www.remove.bg/zh/api#api-changelog)。
+
+  - 图片:
+        地址: https://res.pandateacher.com/WNL7MXAX1670915147720.png
+
   - 大纲:
       标题: 5. 复制API密钥粘贴在【remove-bg.py】文件
       等级: 2
   - 发言:
        谁: 吴枫
        说:
-        - 获取API密钥之后，对密钥进行复制，并且回到VScode终端。
-        - 点击remove-bg.py文件，按照下面👇所提供的图进行填写。
-        - 重点注意一下，最后要用**快捷键【ctrl+s】**进行保存，否则**一定会报错**。
+        - 最后，将API密钥粘贴在VSCode的终端中。
+        - 点击**remove-bg.py**文件，API密钥粘贴至如下位置👇。
   - 图片:
-        地址: https://res.pandateacher.com/N72WSPRD1669346575934.png 
+        地址: https://res.pandateacher.com/8IP2BLQQ1670914866340.png 
   - 发言:
        谁: 吴枫
        说:
+        - 重点来了，记得**【ctrl+s】**保存。
         - |
-         #### 检查代码是否保存的方法
+         #### 检查代码是否保存
          * 1. 代码文件这里有白点显示，意味着没有保存好。
          * 2. 文件侧边栏图标有显示数字，意味着没有保存好。
-         如下图👇：
+       
   - 图片:
-        地址: https://res.pandateacher.com/TZU145WB1670425511422.png
+        地址: https://res.pandateacher.com/SEP3C81L1670915296869.png
   - 大纲:
-      标题: 6. 将待抠图的图片放在代码包里面的img文件夹
+      标题: 6. 将待抠的图片放在同一个文件夹
       等级: 2 
   - 发言:
        谁: 吴枫
        说:
             
 
-        - 将需要抠图的图片放在代码包里面的img文件夹📁，并**【ctrl+s】**进行保存，如👇下图：
+        - 将需要抠图的图片放在代码包里面的**img文件夹**📁，**【ctrl+s】**进行保存，如👇下图：
   - 图片:
-        地址: https://res.pandateacher.com/BZKAQJW31669180552666.png
+        地址: https://res.pandateacher.com/P3DHW8G81670915399817.png
 
   - 大纲:
-      标题: 7. VSCode终端运行程序执行的指令
+      标题: 7. 在VSCode终端输入项目执行指令
       等级: 2
   - 发言:
        谁: 吴枫
@@ -145,14 +154,16 @@ $schema: Dialog
          ```python
          python remove-bg.py
          ```
-  - 发言:
-       谁: 吴枫
-       说:
-        - 代码运行结束后，你可以在img文件夹内查看已抠图的图片，如图👇：
   - 图片:
-        地址: https://res.pandateacher.com/MNEXPZMB1669180825503.png
+        地址: https://res.pandateacher.com/Y7PNGNHV1670915545667.png
   - 发言:
        谁: 吴枫
        说:
-        - 如你所见，在短短5分钟内，这个程序就替你完成了批量化的抠图工作。
+        - 代码运行结束后，你可以在**img文件夹**查看抠图后的图片👇：
+  - 图片:
+        地址: https://res.pandateacher.com/WXG7IHZP1670915608351.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 如你所见，短短几秒钟，这个程序就完成了批量抠图的任务。
   - 撒花: 

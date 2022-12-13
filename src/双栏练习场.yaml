@@ -4,16 +4,7 @@ $schema: Dialog
   标题: AI一键抠图案例分享
 
   大纲列表:
-    - 标题: 1.准备运行环境
-      等级: 1
-    - 标题: a.打开VSCode，点击扩展按钮
-      等级: 2
-    - 标题: b.在搜索框输入Chinese，点击install，并在右边再次点击install
-      等级: 2
-    - 标题: c.重启VSCode
-      等级: 2
-
-    - 标题: 2.打开代码包
+    - 标题: 1.打开代码包
       等级: 1
     - 标题: a.拖动文件夹至代码区
       等级: 2
@@ -24,7 +15,7 @@ $schema: Dialog
     - 标题: d.在终端窗口输入一条指令：pip install removebg，并回车
       等级: 2
 
-    - 标题: 3.获取抠图网站API密钥
+    - 标题: 2.获取抠图网站API密钥
       等级: 1
     - 标题: a.打开抠图网页
       等级: 2
@@ -37,7 +28,7 @@ $schema: Dialog
     - 标题: e.新建并复制密钥
       等级: 2
 
-    - 标题: 4.使用API密钥批量抠图
+    - 标题: 3.使用API密钥批量抠图
       等级: 1
     - 标题: a.在remove-bg.py文件添加密钥，并【Ctrl+S】保存
       等级: 2
@@ -50,12 +41,7 @@ $schema: Dialog
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
   内容:   
  
-  - 发言:
-       谁: 吴枫
-       说:
-        - 现在我们进入实操课程，首先记得**先启动右侧的云桌面**。
-        - 此处需要等待云桌面完全启动，只需要2~3分钟。
-        - 在等待过程中你可以按【继续】，熟悉一遍实操的基本步骤。
+
   - 云桌面上传:
       云桌面id: dt-lMXiTwLf 
       文件名: 代码包
@@ -64,14 +50,13 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 这是你将要使用的代码文件，点击【上传至云桌面】，系统会自动帮助你解压至云桌面。
-        - 你一定要等待它解压完成后，再使用VS Code打开文件夹。
+        - 一定要等待它解压完成后，再使用VSCode打开文件夹。
   - 图片:
-      地址: https://res.pandateacher.com/QHJSN8YI1669363315028.png
+      地址: https://res.pandateacher.com/T5WLUM3K1670916000817.png
   - 发言:
        谁: 吴枫
        说:
-        - 让我们正式开始吧。请跟随下图的**实现步骤**逐一完成每个步骤。
-        - 一定要记得看清楚步骤的细节提示！！这个非常重要！！
+        - 接下来根据左边提示，在右边云桌面实操吧。
   - 大纲:
       标题: 1.准备运行环境
       等级: 1
@@ -79,54 +64,25 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 云桌面开机后，你会发现我已经为你安装好了必要的运行环境。
-        - 但是因为云桌面的特殊性(一人一机)，被更新后的云桌面，所有软件都会呈现初始状态。
-        - 为了能顺畅地开始你的实操，你需要进行一些必要的设置。
+
   - 大纲:
-      标题: a.打开VSCode，点击扩展按钮
-      等级: 2
-  - 图片:
-      地址: https://res.pandateacher.com/FXBQP8RM1669343806059.png
-  - 大纲:
-      标题: b.在搜索框输入Chinese，点击install
-      等级: 2
-  - 图片:
-      地址: https://res.pandateacher.com/19P4U9FO1669343900860.png
-  - 大纲:
-      标题: c.重启VSCode
-      等级: 2
-  - 图片:
-      地址: https://res.pandateacher.com/JGDKC7GR1669343952985.png
-  - 发言:
-      谁: 吴枫
-      说:
-        - 重启后的界面如下图。
-  - 图片:
-      地址: https://res.pandateacher.com/U3G81SDC1669344124932.png
-  - 大纲:
-      标题: 2.打开代码包
+      标题: 1.打开代码包
       等级: 1
   - 大纲:
-      标题: a.点击文件右键，通过Code打开文件夹
+      标题: a.右键单击文件，选择通过Code打开文件夹
       等级: 2
   - 图片:
-      地址: https://res.pandateacher.com/8IH7TNM31670254167616.png
+      地址: https://res.pandateacher.com/T3HVROSO1670916227019.png
   - 大纲:
-      标题: b.“信任此作者”
+      标题: b.选择“是，信任此作者”
       等级: 2
   - 图片:
-      地址: https://res.pandateacher.com/19L7K3BJ1669344291080.png
-  - 发言:
-      谁: 吴枫
-      说:
-        - 然后会显示这些提示，一律选择关闭。
+      地址: https://res.pandateacher.com/ADZB9DVC1670916268534.png
+
+  - 旁白: 如果你的VSCode是英文模式，关闭VSCode，重新打开即可切换中文。
+
   - 图片:
-      地址: https://res.pandateacher.com/1VOFXVSH1669344356598.png
-  - 发言:
-      谁: 吴枫
-      说:
-        - 代码包打开后，你会看到这个区域长这样。
-  - 图片:
-      地址: https://res.pandateacher.com/LPDN2Q7Q1669344374410.png
+      地址: https://res.pandateacher.com/OLJTYLPU1670916373819.png
   - 发言:
         谁: 吴枫
         说:
@@ -141,7 +97,7 @@ $schema: Dialog
       - 发言:
           谁: 吴枫
           说:
-           - 不错，那我们继续往下走
+           - 不错，那我们继续
     - 模式: 不是，长得不一样
       内容:
       - 发言:
@@ -149,44 +105,25 @@ $schema: Dialog
           说:
            - 你可以联系你的助教老师帮助你。
   - 大纲:   
-      标题: c.在软件上方的导航栏找到【终端】，打开它并点击下方的【新建终端】
+      标题: c.在导航栏找到【终端】，选择【新建终端】
       等级: 2
   - 图片:
-      地址: https://res.pandateacher.com/XFG5VQR81669344724459.png
+      地址: https://res.pandateacher.com/BPK23KT91670912878646.png
   - 大纲:    
-      标题: d.在终端窗口输入一条指令：pip install removebg，并回车
+      标题: d.在终端窗口输入指令，并单击回车下载库
       等级: 2
-  - 图片:
-      地址: https://res.pandateacher.com/NRLX9EGQ1669344776694.png
   - 发言:
-      谁: 吴枫
-      说:
-        - 运行成功后，终端如下图显示。
+        谁: 吴枫
+        说:      
+        - |
+         ```python
+          pip install removebg
+          ```
   - 图片:
-      地址: https://res.pandateacher.com/ZO4R34ZJ1669344776631.png
-  - 发言:
-      谁: 吴枫
-      说:
-        - 运行后是否如图所示？
-  - 单选:
-        选项:
-          - 是的，没问题
-          - 不是，长得不一样
-  - 匹配:
-    - 模式: 是的，没问题
-      内容: 
-      - 发言:
-          谁: 吴枫
-          说:
-           - 不错，好的开始是成功的一半。
-    - 模式: 不是，长得不一样
-      内容:
-      - 发言:
-          谁: 吴枫
-          说:
-           - 耐心检查步骤是否出现错误，相信一定能够解决。
+      地址: https://res.pandateacher.com/AAESOSHO1670913628932.jpg
+
   - 大纲:
-      标题: 3.获取抠图网站API密钥
+      标题: 2.获取抠图网站API密钥
       等级: 1
   - 大纲:
       标题: a.打开抠图网页
@@ -194,94 +131,75 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-        - 我为你准备了链接，点击👉[抠图网站](https://www.remove.bg/zh/api#remove-background)即可查看。
-        - 当然，你也可以在下方复制它，然后粘贴到云桌面的谷歌浏览器。
+        - 点击打开👉[抠图网站](https://www.remove.bg/zh/api#remove-background)。
+        - 当然，你也可以在下方复制它，然后粘贴到云桌面的谷歌浏览器中。
         - |
               ```python
               https://www.remove.bg/zh/api#remove-background
               ```
   - 图片:
-      地址: https://res.pandateacher.com/435WICV11669363388708.jpg
+      地址: https://res.pandateacher.com/AJ2ORN521670918667757.png
   - 大纲:
-      标题: b.点击【Get API Key】，使用电子邮箱注册账号
+      标题: b.注册removebg账号
       等级: 2
   - 图片:
-      地址: https://res.pandateacher.com/R7YQOGSC1669345535707.png
+      地址: https://res.pandateacher.com/JGYI75MO1670918692524.png
   - 发言:
       谁: 吴枫
       说:
-        - 进入网站，你会看到获取API密钥的入口，点击它。
-        - 然后你会看到登陆和注册账号的界面。
+        - 进入网站，你会看到**【Get API Key】**，点击它。
+        - 接下来，选择电子邮箱注册，并设置你的API账号密码。
   - 图片:
-      地址: https://res.pandateacher.com/CSH85OWM1669345535795.png
+      地址: https://res.pandateacher.com/TT3EK74H1670918712940.png
   - 发言:
       谁: 吴枫
       说:
-        - 选择电子邮箱注册，并设置你的API账号密码。
-  - 图片:
-      地址: https://res.pandateacher.com/OULNNOZJ1669345535755.png
-  - 图片:
-      地址: https://res.pandateacher.com/8MHIAU6W1669345789714.png
-  - 发言:
-      谁: 吴枫
-      说:
-        - 然后你会看到这个界面，表示网站已经给你的邮箱发送了邮件。
+        - 看到以上界面，表示网站已经给你的邮箱发送了邮件。
   - 大纲:
       标题: c.打开邮箱查看邮件，确认授权
       等级: 2
   - 图片:
-      地址: https://res.pandateacher.com/M7LOY5LL1669345981065.png
-  - 大纲:
-      标题: d.回到网页，使用注册时设置好的密码登陆
-      等级: 2
-  - 图片:
-      地址: https://res.pandateacher.com/CG81XX2X1669345981121.png
-  - 图片:
-      地址: https://res.pandateacher.com/1WP5UAAE1669345980980.jfif
+      地址: https://res.pandateacher.com/X9I3G2YM1670918802070.png
+
   - 发言:
       谁: 吴枫
       说:
-        - 这样就是登陆成功了。
+        - 现在，你已经注册成功了。
   - 大纲:
       标题: e.新建并复制密钥
       等级: 2
-  - 图片:
-      地址: https://res.pandateacher.com/17MX4BS11669346194329.jfif
+
   - 发言:
       谁: 吴枫
       说:
-        - 这里是获取密钥的入口。
+        - 登录你刚注册的账号，并在菜单栏找到API密钥。
   - 图片:
-      地址: https://res.pandateacher.com/63465AXM1669346194383.jfif
+      地址: https://res.pandateacher.com/PRSM2NL41670918881904.png
   - 发言:
       谁: 吴枫
       说:
-        - 这里可以为你的密钥取个名字。
+        - 为你的密钥取个名字，复制下来并单击保存。
   - 图片:
-      地址: https://res.pandateacher.com/QP93IHST1669346194445.png
-  - 发言:
-      谁: 吴枫
-      说:
-        - 保存并复制它，你就成功获取到一个有效的API密钥了。
-        - 我们马上开始用它批量抠图吧。
+      地址: https://res.pandateacher.com/I6Z4NTUJ1670918914573.png
+
   - 大纲:
-      标题: 4.使用API密钥批量抠图
+      标题: 3.使用API密钥批量抠图
       等级: 1
   - 大纲:
-      标题: a.在【remove-bg.py】文件替换密钥，并【Ctrl+S】保存
+      标题: a.打开VSCode，替换【remove-bg.py】文件中的'密钥'，【Ctrl+S】保存
       等级: 2
   - 图片:
-      地址: https://res.pandateacher.com/N72WSPRD1669346575934.png
+      地址: https://res.pandateacher.com/8IP2BLQQ1670914866340.png
   - 大纲:
-      标题: b.在终端窗口输入一条指令：python remove-bg.py，并回车
+      标题: b.在终端窗口输入指令：python remove-bg.py，单击回车。
       等级: 2
   - 图片:
-      地址: https://res.pandateacher.com/2SZCEBAK1669346655353.png
+      地址: https://res.pandateacher.com/Y7PNGNHV1670915545667.png
   - 大纲:      
       标题: c.查看抠图结果
       等级: 2       
   - 图片:
-      地址: https://res.pandateacher.com/64GW2WAI1669346516000.png
+      地址: https://res.pandateacher.com/WXG7IHZP1670915608351.png
   - 发言:
        谁: 吴枫
        说:
@@ -303,4 +221,4 @@ $schema: Dialog
       - 发言:
           谁: 吴枫
           说:
-           - 检查一下是否出现了什么问题。
+           - 回忆上面的步骤，检查一下是否出现了什么问题。
