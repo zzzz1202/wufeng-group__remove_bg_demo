@@ -30,7 +30,7 @@ $schema: Dialog
 
     - 标题: 3.使用API密钥批量抠图
       等级: 1
-    - 标题: a.在remove-bg.py文件添加密钥，并【Ctrl+S】保存
+    - 标题: a.在remove-bg.py文件添加密钥，并【Ctrl+s】保存
       等级: 2
     - 标题: b.在终端窗口输入一条指令：python remove-bg.py，并回车
       等级: 2
@@ -174,7 +174,7 @@ $schema: Dialog
       说:
         - 登录你刚注册的账号，并在菜单栏找到API密钥。
   - 图片:
-      地址: https://res.pandateacher.com/PRSM2NL41670918881904.png
+      地址: https://res.pandateacher.com/DNYHSNNJ1670922024837.jpg
   - 发言:
       谁: 吴枫
       说:
@@ -186,13 +186,20 @@ $schema: Dialog
       标题: 3.使用API密钥批量抠图
       等级: 1
   - 大纲:
-      标题: a.打开VSCode，替换【remove-bg.py】文件中的'密钥'，【Ctrl+S】保存
+      标题: a.打开VSCode，替换【remove-bg.py】文件中的'密钥'，【Ctrl+s】保存
       等级: 2
   - 图片:
       地址: https://res.pandateacher.com/8IP2BLQQ1670914866340.png
   - 大纲:
       标题: b.在终端窗口输入指令：python remove-bg.py，单击回车。
       等级: 2
+  - 发言:
+        谁: 吴枫
+        说:      
+        - |
+         ```python
+          python remove-bg.py
+          ```
   - 图片:
       地址: https://res.pandateacher.com/Y7PNGNHV1670915545667.png
   - 大纲:      
