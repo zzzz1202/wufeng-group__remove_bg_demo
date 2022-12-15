@@ -1,7 +1,7 @@
 {
-  "name": "一键批量抠图（体验）",
-  "description": "利用 Python 脚本调用 removebg api 实现一键批量抠图",
-  "version": "0.0.4",
+  "name": "Removebg一键抠图",
+  "description": "抠图小白的福利，运行Python代码，就能立刻抠图，秒杀设计师朋友！",
+  "version": "0.0.5",
   "main": "main",
   "input": "src",
   "output": "out",
