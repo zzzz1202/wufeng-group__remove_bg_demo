@@ -42,11 +42,14 @@ $schema: Dialog
       标题: 1. 安装编程环境
       等级: 2
   - 旁白: 搭建环境是跑代码项目的重要步骤。
+
+
   - 发言:
        谁: 吴枫
        说:
         - 这个案例代码的编程环境选用的是Python解释器和VSCode编辑器。
-        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉[吴枫安装指引](https://wufeng.cleword.com/invite-join/invtEers3gfaf5TK6nhpTwmXQ)。
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉<a href="https://wufeng.cleword.com/invite-join/invtlO9nKIMrz407OpYqVJvWO"><font color=191970>吴枫安装指引</font></a>。
+
 
 
   - 大纲:
@@ -56,7 +59,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 点击下载👉[AI抠图代码包](https://res.pandateacher.com/Z6HH7T4S1669174990644.zip)，并进行解压。
+        - 点击下载👉<a href="https://res.pandateacher.com/Z6HH7T4S1669174990644.zipO"><font color=191970>AI抠图代码包</font></a>，并进行解压。
         - 使用VSCode打开文件，并新建终端，准备运行代码，如下👇
   - 图片:
         地址: https://res.pandateacher.com/BPK23KT91670912878646.png
@@ -92,7 +95,7 @@ $schema: Dialog
        谁: 吴枫
        说:
         - |
-          *  [removebg](https://pypi.org/project/remove-bg-api/)
+          *  <a href="https://pypi.org/project/remove-bg-api/"><font color=191970>removebg</font></a>
 
 
   - 大纲:
@@ -104,8 +107,8 @@ $schema: Dialog
        说:
         - 通过获取抠图网址的API，我们就可以调用这个工具提供的抠图服务。
         - 关于API的介绍，我们后面会有讲，在这里先不讨论。
-        - 首先，点击官网链接注册账号👉[removebg官网](https://www.remove.bg/zh/api#remove-background)。
-        - 其次，在官网获取👉[API密钥](https://www.remove.bg/zh/api#api-changelog)。
+        - 首先，点击官网链接注册账号👉<a href="https://www.remove.bg/zh/api#remove-background"><font color=191970>removebg官网</font></a>。
+        - 其次，在官网获取👉<a href="https://www.remove.bg/zh/api#api-changelog"><font color=191970>API密钥</font></a>。
 
   - 图片:
         地址: https://res.pandateacher.com/WNL7MXAX1670915147720.png

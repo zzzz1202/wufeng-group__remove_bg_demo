@@ -20,7 +20,7 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 同学，你好👏欢迎来到吴枫的案例分享。
-          <audio src="https://res.pandateacher.com/TAGFM8M31670415171889.m4a" controls/>
+          <audio src="https://res.pandateacher.com/V8AW1XH31669688182658.mp4" controls/>
         - 今天，我们会花大概15分钟的时间学习运行一个有趣的代码项目。
         - 在开始学习之前，🤔️你有体验过**自上而下**的学习模式吗？
   - 单选:
