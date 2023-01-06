@@ -132,7 +132,7 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-        - 点击打开👉<a href="https://www.remove.bg/zh/api#remove-background"target="_blank"target="_blank"><strong><font color=0000FF>抠图网站</strong></font></a>。
+        - 点击打开👉<a href="https://www.remove.bg/zh/api#remove-background"target="_blank"><strong><font color=0000FF>抠图网站</strong></font></a>。
         - 当然，你也可以在下方复制它，然后粘贴到云桌面的谷歌浏览器中。
         - |
               ```python
