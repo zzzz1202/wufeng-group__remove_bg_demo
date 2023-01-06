@@ -48,7 +48,7 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 这个案例代码的编程环境选用的是Python解释器和VSCode编辑器。
-        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉点击链接👉<a href="https://cleword.cn/system/public/shrFABYPmQJZJ5GNDjfMVbKM"><strong><font color=0000FF>吴枫安装指引</strong></font></a>。
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉点击链接👉<a href="https://cleword.cn/system/public/shrFABYPmQJZJ5GNDjfMVbKM"target="_blank"><strong><font color=0000FF>吴枫安装指引</strong></font></a>。
 
 
 
@@ -59,7 +59,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 点击下载👉<a href="https://res.pandateacher.com/Z6HH7T4S1669174990644.zipO"><strong><font color=0000FF>AI抠图代码包</strong></font></a>，并进行解压。
+        - 点击下载👉<a href="https://res.pandateacher.com/Z6HH7T4S1669174990644.zipO"target="_blank"><strong><font color=0000FF>AI抠图代码包</strong></font></a>，并进行解压。
         - 使用VSCode打开文件，并新建终端，准备运行代码，如下👇
   - 图片:
         地址: https://res.pandateacher.com/BPK23KT91670912878646.png
@@ -95,7 +95,7 @@ $schema: Dialog
        谁: 吴枫
        说:
         - |
-          *  <a href="https://pypi.org/project/remove-bg-api/"><strong><font color=0000FF>removebg</strong></font></a>
+          *  <a href="https://pypi.org/project/remove-bg-api/"target="_blank"><strong><font color=0000FF>removebg</strong></font></a>
 
 
   - 大纲:
@@ -107,8 +107,14 @@ $schema: Dialog
        说:
         - 通过获取抠图网址的API，我们就可以调用这个工具提供的抠图服务。
         - 关于API的介绍，我们后面会有讲，在这里先不讨论。
-        - 首先，点击官网链接注册账号👉<a href="https://www.remove.bg/zh/api#remove-background" target="_blank"><strong><font color=0000FF>removebg官网</strong></font></a>。
-        - 其次，在官网获取👉<a href="https://www.remove.bg/zh/api#api-changelog"><strong><font color=0000FF>API密钥</strong></font></a>。
+        - 首先，点击官网链接注册账号👉
+        <a href="https://www.remove.bg/zh/api#remove-background" target="_blank"target="_blank"><strong><font color=0000FF>removebg官网</strong></font></a>。
+
+        <a href="https://www.remove.bg/zh/api#remove-background"target="_blank"><strong><font color=0000FF>removebg官网</strong></font></a>。
+
+
+
+        - 其次，在官网获取👉<a href="https://www.remove.bg/zh/api#api-changelog"target="_blank"><strong><font color=0000FF>API密钥</strong></font></a>。
 
   - 图片:
         地址: https://res.pandateacher.com/WNL7MXAX1670915147720.png
