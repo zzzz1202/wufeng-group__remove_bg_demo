@@ -187,10 +187,21 @@ $schema: Dialog
       标题: 3.使用API密钥批量抠图
       等级: 1
   - 大纲:
-      标题: a.打开VSCode，替换【remove-bg.py】文件中的'密钥'，【Ctrl+s】保存
+      标题: a.打开VSCode，替换【remove-bg.py】文件中的'密钥'。
       等级: 2
   - 图片:
-      地址: https://res.pandateacher.com/8IP2BLQQ1670914866340.png
+      地址: https://res.pandateacher.com/OENRJ8TU1673002830958.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 重点来了，记得**【Ctrl+s】**保存。
+        - |
+         #### 检查代码是否保存
+         * 1. 代码文件这里有白点显示，意味着没有保存好。
+         * 2. 文件侧边栏图标有显示数字，意味着没有保存好。
+       
+  - 图片:
+        地址: https://res.pandateacher.com/SEP3C81L1670915296869.png
   - 大纲:
       标题: b.在终端窗口输入指令：python remove-bg.py，单击回车。
       等级: 2
