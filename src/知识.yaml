@@ -107,7 +107,7 @@ $schema: Dialog
        说:
         - 通过获取抠图网址的API，我们就可以调用这个工具提供的抠图服务。
         - 关于API的介绍，我们后面会有讲，在这里先不讨论。
-        - 首先，点击官网链接注册账号👉<a target="https://www.remove.bg/zh/api#remove-background"><strong><font color=0000FF>removebg官网</strong></font></a>。
+        - 首先，点击官网链接注册账号👉<a href="https://www.remove.bg/zh/api#remove-background" target="_blank"><strong><font color=0000FF>removebg官网</strong></font></a>。
         - 其次，在官网获取👉<a href="https://www.remove.bg/zh/api#api-changelog"><strong><font color=0000FF>API密钥</strong></font></a>。
 
   - 图片:
