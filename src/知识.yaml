@@ -59,7 +59,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 点击下载👉<a href="https://res.pandateacher.com/P76P478U1669342813576.zip"target="_blank"><strong><font color=0000FF>AI抠图代码包</strong></font></a>，并进行解压。
+        - 点击下载👉<a href="https://res.pandateacher.com/代码运行文件夹.zip"target="_blank"><strong><font color=0000FF>AI抠图代码包</strong></font></a>，并进行解压。
         - 使用VSCode打开文件，并新建终端，准备运行代码，如下👇
   - 图片:
         地址: https://res.pandateacher.com/BPK23KT91670912878646.png
