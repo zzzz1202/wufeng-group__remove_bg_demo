@@ -1,7 +1,7 @@
 {
   "name": "Python 调用 AI 一键抠图",
   "description": "抠图小白的福利，运行Python代码，就能立刻抠图，秒杀设计师朋友！",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "main": "main",
   "input": "src",
   "output": "out",
