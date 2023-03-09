@@ -111,9 +111,22 @@ $schema: Dialog
 
   - 图片:
         地址: https://res.pandateacher.com/WNL7MXAX1670915147720.png
-
+  - 发言:
+       谁: 吴枫
+       说:
+        - 注册、登录成功后，在跳转的页面点击【Get API Key】。
   - 图片:
         地址: https://res.pandateacher.com/1HUBONT81678331935648.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 点击【+新API密钥】进入 API 密钥配置界面。
+  - 图片:
+        地址: https://res.pandateacher.com/1HUBONT81678331935648.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 界面内可以为 API 命名，创建后到第二个界面需要在**复制** API 后【保存更改】。
   - 大纲:
       标题: 5. 复制API密钥粘贴在【remove-bg.py】文件
       等级: 2
